@@ -350,6 +350,24 @@ Execute the following SQL query to view the movie records:
 SELECT * FROM MOVIE;
 ```
 
+### Output
+
+#### POST Request in postman
+<img width="739" height="455" alt="image" src="https://github.com/user-attachments/assets/22d31c8a-0ac6-4088-a196-82a3dd380c9f" />
+
+### GET Request in postman
+<img width="740" height="562" alt="image" src="https://github.com/user-attachments/assets/33901b28-d0f6-446d-8fd3-e93f8df0b1f5" />
+
+### PUT Request in postman
+<img width="749" height="462" alt="image" src="https://github.com/user-attachments/assets/88bb699e-f3c2-4cca-bfbc-3a5acafa141b" />
+
+### DELETE Request in postman
+<img width="754" height="298" alt="image" src="https://github.com/user-attachments/assets/c542f9ba-9b90-4adc-9781-123d31537ccd" />
+
+### h2-console
+<img width="578" height="285" alt="image" src="https://github.com/user-attachments/assets/f6472761-83d4-4190-83d9-56e6038127cb" />
+
+
 ## RESULT
 
 Thus, a Spring Boot application was successfully developed to store and retrieve movie details using Hibernate ORM, Spring Data JPA, H2 Database, and REST APIs.
